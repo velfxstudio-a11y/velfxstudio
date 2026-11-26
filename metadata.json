@@ -1,0 +1,8 @@
+{
+  "name": "VELFX Studio",
+  "description": "VELFX Studio is a luxury visual studio in Sri Lanka. We design graphics, edit video and build websites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
